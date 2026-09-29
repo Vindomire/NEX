@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "SRN3015C-100M") (type "KiCad") (uri "${KIPRJMOD}/Libraries") (options "") (descr ""))
+)
