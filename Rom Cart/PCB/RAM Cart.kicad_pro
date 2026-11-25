@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -524,7 +524,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "./",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -661,7 +661,7 @@
         "uuid": "2479213f-20d7-4936-9c27-0aac394668c8"
       }
     ],
-    "used_designators": "L1-3,R1-13,FB1-3,#PWR1-149,#PWR151-152,D1,C1-69,U1-17,F1-3,J1-4",
+    "used_designators": "P1,L1-4,TP1-2,R1-18,Y1-2,FB1-4,#PWR1-190,D1,C1-87,U1-17,F1-3,J1-4",
     "variants": []
   },
   "sheets": [
