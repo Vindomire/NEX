@@ -1,4 +1,4 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "SRN3015C-100M") (type "KiCad") (uri "${KIPRJMOD}/Libraries") (options "") (descr ""))
+	(lib (name "SRN3015C-100M") (type "KiCad") (uri "${KIPRJMOD}/Libraries/2026-09-20_00-25-16.kicad_sym") (options "") (descr ""))
 )
