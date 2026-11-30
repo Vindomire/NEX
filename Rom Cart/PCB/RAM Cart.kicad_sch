@@ -11284,6 +11284,12 @@
 		(uuid "0ce08f33-975f-4f19-bb82-32e28bae812a")
 	)
 	(junction
+		(at 36.83 368.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0f8d8cdb-72d7-43dd-9740-ccc8107b36d3")
+	)
+	(junction
 		(at 139.7 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11456,6 +11462,12 @@
 		(diameter 0)
 		(color 255 2 0 1)
 		(uuid "36683fa7-b9f6-49b1-9c18-f65230ae866c")
+	)
+	(junction
+		(at 91.44 379.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "38035e22-035f-4f0f-87d6-5a65d0744fda")
 	)
 	(junction
 		(at 234.95 133.35)
@@ -15946,6 +15958,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 379.73) (xy 91.44 379.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e26f295-854f-4e48-9969-17350aa3a796")
+	)
+	(wire
+		(pts
 			(xy 330.2 374.65) (xy 327.66 374.65)
 		)
 		(stroke
@@ -18672,6 +18694,16 @@
 			(color 255 0 0 1)
 		)
 		(uuid "c3e8027e-8214-4532-8f00-3dc5197a4eb8")
+	)
+	(wire
+		(pts
+			(xy 33.02 368.3) (xy 36.83 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c40233b6-8e5c-45e4-91a8-16eebadd4b4b")
 	)
 	(wire
 		(pts
@@ -32281,6 +32313,106 @@
 		)
 	)
 	(symbol
+		(lib_id "Memory_RAM:APS6404L-3SQRx-SN")
+		(at 523.24 322.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "28ef8b85-6d96-4d0d-bcd9-cbbe38fdfa8f")
+		(property "Reference" "U8"
+			(at 532.13 321.3099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "EPCS4SI8N"
+			(at 532.13 323.8499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 523.24 337.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS6404L_3SQR_v2_3_PKG-1954826.pdf"
+			(at 523.24 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "64 Mbit / 8M x 8-bits serial pseudo SRAM MEMORY, up to 133MHz, 2.7-3.6V supply, SOIC-8 (SOP-8)"
+			(at 523.24 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "f023b912-660a-4cf1-a8ce-76e117ebabd6")
+		)
+		(pin "5"
+			(uuid "2c7051c3-57bf-4246-80a4-191548885d70")
+		)
+		(pin "7"
+			(uuid "62a87b98-93a0-4fbb-9cf1-ca0f70fb655e")
+		)
+		(pin "6"
+			(uuid "e33acd7d-6ff7-420c-a7ea-1062f75b33d2")
+		)
+		(pin "3"
+			(uuid "9faedc3f-39c2-4c5c-821c-7063558cef97")
+		)
+		(pin "1"
+			(uuid "8b74c778-66f3-4929-bf76-06d4595c55bc")
+		)
+		(pin "8"
+			(uuid "aa68b88d-4b8f-46dd-b93f-be75cab15563")
+		)
+		(pin "2"
+			(uuid "af944872-519e-4997-9b26-27a4e98e0d53")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 344.17 93.98 180)
 		(unit 1)
@@ -33762,6 +33894,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 102.87 379.73 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35e79cb6-53db-4499-ac89-7bf9e9b83551")
+		(property "Reference" "#PWR025"
+			(at 99.06 379.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 107.95 379.73 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 102.87 379.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 379.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 102.87 379.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "610f7dc3-658a-46ce-817b-91e37997fb66")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 318.77 157.48 270)
 		(unit 1)
@@ -33833,6 +34042,85 @@
 			(project "RAM Cart"
 				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
 					(reference "#PWR0144")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 99.06 379.73 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "375052ef-7ddb-4be7-baa5-1f04e8912274")
+		(property "Reference" "R19"
+			(at 99.06 382.778 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10 kΩ"
+			(at 99.06 385.318 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 99.06 381.508 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 379.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 99.06 379.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9215c8e5-260b-4ed5-b916-29b6e2f92da1")
+		)
+		(pin "1"
+			(uuid "e8d53e13-7924-4087-8055-5ca2c947faf8")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -49685,6 +49973,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 29.21 368.3 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca8f92ac-83ad-4923-94f8-187021ea2d3c")
+		(property "Reference" "R17"
+			(at 29.21 365.252 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10 kΩ"
+			(at 29.21 362.712 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 29.21 366.522 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 29.21 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3466269c-a023-43ef-a01f-5bb04e6a559b")
+		)
+		(pin "1"
+			(uuid "f0ff8e3d-448a-4b64-8fce-890074a13adf")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 36.83 115.57 180)
 		(unit 1)
@@ -52915,6 +53282,83 @@
 			(project "RAM Cart"
 				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
 					(reference "C76")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 25.4 368.3 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ebfcced6-37a4-4e6d-89a0-009bdc69a159")
+		(property "Reference" "#PWR022"
+			(at 29.21 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 20.32 368.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.4 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 25.4 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58b71b06-6277-480e-ad5a-1b99642a624c")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
