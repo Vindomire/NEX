@@ -5433,6 +5433,250 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "EP4CE6E22C8N:EPCS4SI8N"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U8"
+				(at 8.89 1.2701 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "EPCS4SI8N"
+				(at 8.89 -1.2699 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS6404L_3SQR_v2_3_PKG-1954826.pdf"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "64 Mbit / 8M x 8-bits serial pseudo SRAM MEMORY, up to 133MHz, 2.7-3.6V supply, SOIC-8 (SOP-8)"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "qspi qpi spi psram"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*SOIC*3.9x4.9mm*P1.27mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "EPCS4SI8N_0_1"
+				(rectangle
+					(start -7.62 10.16)
+					(end 7.62 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "EPCS4SI8N_1_1"
+				(pin input line
+					(at -10.16 7.62 0)
+					(length 2.54)
+					(name "~{CE}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "SO/SIO1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "SIO2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "SI/SIO0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "SCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "SIO3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 12.7 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Fuses:Bourns_MF-LSMF075X-2"
 			(pin_numbers
 				(hide yes)
@@ -11178,7 +11422,7 @@
 	(text_box "EP4CE6E22C8N FPGA (CHIP NOT DEV BOARD)"
 		(exclude_from_sim no)
 		(at 307.34 15.24 0)
-		(size 271.78 260.35)
+		(size 273.05 260.35)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -11234,6 +11478,26 @@
 			(justify left top)
 		)
 		(uuid "dce238d2-aef1-4e2a-906f-c9cfda8d70f9")
+	)
+	(text_box "Active Configuration Flash"
+		(exclude_from_sim no)
+		(at 520.7 279.4 0)
+		(size 59.69 53.34)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ff8a05ca-50ca-4c8e-ba14-85153bf7706b")
 	)
 	(junction
 		(at 452.12 238.76)
@@ -11536,6 +11800,12 @@
 		(uuid "4c8b53b6-306a-4788-9e39-23659cfb2edb")
 	)
 	(junction
+		(at 552.45 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e77732c-ee72-459b-b89b-f5e7393166ae")
+	)
+	(junction
 		(at 54.61 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11572,10 +11842,22 @@
 		(uuid "5963e69f-d5e5-47fc-8e28-ab15c6fcb0ff")
 	)
 	(junction
+		(at 543.56 302.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a457696-d7ae-4c89-81c1-321818781d44")
+	)
+	(junction
 		(at 88.9 233.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5fbe5635-c311-490e-8754-60374b3e10fb")
+	)
+	(junction
+		(at 91.44 379.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6076ee37-02d5-47a2-aa36-4efcee57191b")
 	)
 	(junction
 		(at 289.56 149.86)
@@ -11770,6 +12052,12 @@
 		(uuid "8b9ca5c1-6360-4f86-b3e0-9fcfbad0a044")
 	)
 	(junction
+		(at 36.83 368.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c65975f-3532-422f-803c-1735e542a4cb")
+	)
+	(junction
 		(at 454.66 58.42)
 		(diameter 0)
 		(color 0 0 0 1)
@@ -11860,7 +12148,7 @@
 		(uuid "9b3c4501-08cf-45e7-b351-7da101625471")
 	)
 	(junction
-		(at 345.44 111.76)
+		(at 337.82 111.76)
 		(diameter 0)
 		(color 255 0 0 1)
 		(uuid "9b57315f-25c7-40f3-ac8a-460cd3f611eb")
@@ -11930,6 +12218,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aed1e543-fffc-482a-a135-9abf3e95c27e")
+	)
+	(junction
+		(at 553.72 295.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b151e36d-079e-4f2b-be27-4e85fe35349c")
 	)
 	(junction
 		(at 394.97 36.83)
@@ -12338,10 +12632,6 @@
 		(uuid "355fb6b5-f9af-49a6-99dd-48c22531c72a")
 	)
 	(no_connect
-		(at 355.6 107.95)
-		(uuid "3a6a0f88-de16-4d80-a812-de2073c1a20b")
-	)
-	(no_connect
 		(at 218.44 55.88)
 		(uuid "42451c33-db96-4f4b-a376-b44187919d4d")
 	)
@@ -12424,10 +12714,6 @@
 	(no_connect
 		(at 168.91 124.46)
 		(uuid "f4568530-45ec-432c-b6df-51f56cb0b011")
-	)
-	(no_connect
-		(at 232.41 67.31)
-		(uuid "f5fdf87e-5182-41e4-8615-99b9b5ad7812")
 	)
 	(wire
 		(pts
@@ -12897,7 +13183,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 203.2) (xy 344.17 203.2)
+			(xy 355.6 203.2) (xy 350.52 203.2)
 		)
 		(stroke
 			(width 0)
@@ -13150,16 +13436,6 @@
 			(color 0 0 0 1)
 		)
 		(uuid "147f4292-3a1f-4b77-b47c-f3dcdf143d9d")
-	)
-	(wire
-		(pts
-			(xy 36.83 368.3) (xy 36.83 365.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15208049-dc80-445a-9915-536709de2497")
 	)
 	(wire
 		(pts
@@ -13429,6 +13705,16 @@
 			(color 255 0 0 1)
 		)
 		(uuid "1cc02d36-227a-4a58-99dd-fe051efa13b0")
+	)
+	(wire
+		(pts
+			(xy 538.48 304.8) (xy 543.56 304.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d95d053-b81e-49f7-a2a9-3c502374d232")
 	)
 	(wire
 		(pts
@@ -13798,6 +14084,16 @@
 			(color 255 0 0 1)
 		)
 		(uuid "2a66860e-3c1b-4637-b0e7-0fd85dd5a658")
+	)
+	(wire
+		(pts
+			(xy 538.48 309.88) (xy 543.56 309.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a73952b-31ea-4c4a-b325-4db29984a73a")
 	)
 	(wire
 		(pts
@@ -14904,7 +15200,7 @@
 	)
 	(wire
 		(pts
-			(xy 345.44 109.22) (xy 345.44 111.76)
+			(xy 337.82 109.22) (xy 337.82 111.76)
 		)
 		(stroke
 			(width 0)
@@ -15521,6 +15817,16 @@
 	)
 	(wire
 		(pts
+			(xy 553.72 292.1) (xy 553.72 297.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "638fbf44-1fb8-4cfc-aaae-52e37bb0c7eb")
+	)
+	(wire
+		(pts
 			(xy 279.4 165.1) (xy 279.4 157.48)
 		)
 		(stroke
@@ -15571,6 +15877,16 @@
 	)
 	(wire
 		(pts
+			(xy 538.48 314.96) (xy 543.56 314.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64cbb6dc-424c-4cf9-9c43-0d7789441e30")
+	)
+	(wire
+		(pts
 			(xy 278.13 379.73) (xy 280.67 379.73)
 		)
 		(stroke
@@ -15578,6 +15894,16 @@
 			(type default)
 		)
 		(uuid "64d057b0-bdb6-4dd5-80ce-fd2ed2847d48")
+	)
+	(wire
+		(pts
+			(xy 552.45 127) (xy 565.15 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64d8f1fb-dd79-4d59-9121-18ca13b6d8ee")
 	)
 	(wire
 		(pts
@@ -15598,6 +15924,16 @@
 			(type default)
 		)
 		(uuid "65236570-132d-450b-9f00-ee410fef819a")
+	)
+	(wire
+		(pts
+			(xy 538.48 307.34) (xy 543.56 307.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "653c9bbf-565c-457d-8e60-12990e683841")
 	)
 	(wire
 		(pts
@@ -15784,6 +16120,16 @@
 			(color 0 0 0 1)
 		)
 		(uuid "6a917b6e-9dea-4adf-aa0e-f80ecea573d8")
+	)
+	(wire
+		(pts
+			(xy 538.48 302.26) (xy 543.56 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b18884c-0199-4b59-8ad7-f72590544b25")
 	)
 	(wire
 		(pts
@@ -16546,6 +16892,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 379.73) (xy 91.44 379.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84221dd7-2b11-4bb3-bec3-9a11b64d9fe6")
+	)
+	(wire
+		(pts
 			(xy 69.85 302.26) (xy 76.2 302.26)
 		)
 		(stroke
@@ -16866,6 +17222,16 @@
 	)
 	(wire
 		(pts
+			(xy 33.02 368.3) (xy 36.83 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fbfb4d0-e318-4a2a-ad86-66b66b1f97ef")
+	)
+	(wire
+		(pts
 			(xy 187.96 130.81) (xy 187.96 124.46)
 		)
 		(stroke
@@ -17079,16 +17445,6 @@
 			(color 255 19 0 1)
 		)
 		(uuid "949c3c4c-25c4-4332-b7e7-dc91aac81740")
-	)
-	(wire
-		(pts
-			(xy 91.44 379.73) (xy 91.44 382.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94af9ae9-2f08-40fb-9ca8-9c2e15fd3f25")
 	)
 	(wire
 		(pts
@@ -17420,17 +17776,6 @@
 			(color 255 4 0 1)
 		)
 		(uuid "9e95a69e-7858-422e-a818-291b1b28c805")
-	)
-	(wire
-		(pts
-			(xy 345.44 111.76) (xy 355.6 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 255 0 0 1)
-		)
-		(uuid "9ecb9db8-f7a5-4f32-9084-22d86ba9d02a")
 	)
 	(wire
 		(pts
@@ -18055,6 +18400,16 @@
 	)
 	(wire
 		(pts
+			(xy 543.56 299.72) (xy 543.56 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4d58c92-d817-4fa4-a573-cb16b8e7e491")
+	)
+	(wire
+		(pts
 			(xy 561.34 180.34) (xy 539.75 180.34)
 		)
 		(stroke
@@ -18559,7 +18914,7 @@
 	)
 	(wire
 		(pts
-			(xy 326.39 111.76) (xy 345.44 111.76)
+			(xy 326.39 111.76) (xy 355.6 111.76)
 		)
 		(stroke
 			(width 0)
@@ -18860,7 +19215,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 207.01) (xy 344.17 207.01)
+			(xy 355.6 207.01) (xy 350.52 207.01)
 		)
 		(stroke
 			(width 0)
@@ -19508,7 +19863,7 @@
 	)
 	(wire
 		(pts
-			(xy 341.63 109.22) (xy 345.44 109.22)
+			(xy 335.28 109.22) (xy 337.82 109.22)
 		)
 		(stroke
 			(width 0)
@@ -19868,6 +20223,16 @@
 	)
 	(wire
 		(pts
+			(xy 538.48 312.42) (xy 543.56 312.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e696e455-15e9-48b5-8935-86d4c103dec0")
+	)
+	(wire
+		(pts
 			(xy 311.15 149.86) (xy 347.98 149.86)
 		)
 		(stroke
@@ -19897,6 +20262,16 @@
 			(color 255 0 0 1)
 		)
 		(uuid "e80b275c-4455-4841-9de4-51fec4d8c9b8")
+	)
+	(wire
+		(pts
+			(xy 232.41 67.31) (xy 237.49 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e81f665b-7a7e-4ed0-ba09-81837d34d653")
 	)
 	(wire
 		(pts
@@ -20469,7 +20844,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 199.39) (xy 344.17 199.39)
+			(xy 355.6 199.39) (xy 350.52 199.39)
 		)
 		(stroke
 			(width 0)
@@ -20827,7 +21202,7 @@
 	)
 	(global_label "PS nSTATUS"
 		(shape input)
-		(at 341.63 109.22 180)
+		(at 335.28 109.22 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -20837,7 +21212,7 @@
 		)
 		(uuid "038ea309-332d-4bb0-910c-647d0f66af6c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 327.2754 109.22 0)
+			(at 320.9254 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20966,6 +21341,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "PS DATA0"
+		(shape input)
+		(at 538.48 309.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "069a3273-5d9c-4e43-8a07-69e88e5a8386")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 526.4234 309.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -21150,6 +21549,30 @@
 		(uuid "0c7742d5-aa18-420a-9c26-4dd4449ead23")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 224.0257 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MSEL1 MODE"
+		(shape input)
+		(at 565.15 127 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0c7879b7-1943-404e-9c88-3383db024207")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 579.9883 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21977,6 +22400,54 @@
 			)
 		)
 	)
+	(global_label "PS DCLK"
+		(shape input)
+		(at 538.48 304.8 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2ca90a7d-7648-4364-92aa-91f8b508d93b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 527.2096 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "AS CONF nCSO"
+		(shape input)
+		(at 538.48 302.26 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2e16ccaf-eb35-401d-8d5d-450d5b18fb1d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 521.2829 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "Cart PPU_A3"
 		(shape input)
 		(at 363.22 367.03 0)
@@ -22267,7 +22738,7 @@
 	)
 	(global_label "FPGA CIRAM_CE"
 		(shape input)
-		(at 344.17 199.39 180)
+		(at 350.52 199.39 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -22277,7 +22748,7 @@
 		)
 		(uuid "37589a2a-d8d2-45bc-b27b-10a08bae9e6d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 326.4286 199.39 0)
+			(at 332.7786 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22374,6 +22845,30 @@
 		(uuid "3acd642c-1415-473c-bc77-345f23c09da8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 378.2399 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MSEL1 MODE"
+		(shape input)
+		(at 237.49 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3bc05c99-aa11-45de-8ea5-7821ec98d5a0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 252.3283 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22878,6 +23373,30 @@
 		(uuid "4862c0d2-5c8f-4666-a215-26fa11f4dfc3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 161.5101 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "PSRAM SIO_2"
+		(shape input)
+		(at 538.48 307.34 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4891c488-1fee-4ddd-b7cf-bd4eb4c5dd15")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 522.9158 307.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23395,7 +23914,7 @@
 	)
 	(global_label "FPGA ROMSEL"
 		(shape input)
-		(at 344.17 203.2 180)
+		(at 350.52 203.2 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -23405,7 +23924,7 @@
 		)
 		(uuid "5ab3ce37-5fac-436b-bb6a-ad2e242f13a9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 328.0615 203.2 0)
+			(at 334.4115 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24283,17 +24802,17 @@
 	)
 	(global_label "PSRAM 1 CS"
 		(shape input)
-		(at 36.83 365.76 90)
+		(at 33.02 368.3 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "7dc9749d-9c29-4330-97ff-d5ebd57ab2db")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 36.83 350.8611 90)
+			(at 18.1211 368.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24301,7 +24820,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -24678,6 +25197,30 @@
 		(uuid "89e2dd54-3c29-4773-b478-569abd72373d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 236.1378 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "AS CONF nCSO"
+		(shape input)
+		(at 355.6 107.95 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8afe4c23-3310-4b5c-8a01-3c9f8bf6c59f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 338.4029 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26731,17 +27274,17 @@
 	)
 	(global_label "PSRAM 2 CS"
 		(shape input)
-		(at 91.44 382.27 270)
+		(at 95.25 379.73 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "d6c8d15f-7fdf-4db6-9aaf-56c680d9741a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.44 397.1689 90)
+			(at 110.1489 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26749,7 +27292,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -27163,7 +27706,7 @@
 	)
 	(global_label "FPGA M2"
 		(shape input)
-		(at 344.17 207.01 180)
+		(at 350.52 207.01 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -27173,7 +27716,7 @@
 		)
 		(uuid "e54e2b83-1920-4b2d-8fca-ae9df2dd2a4e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 332.8391 207.01 0)
+			(at 339.1891 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29681,6 +30224,85 @@
 			(project "RAM Cart"
 				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
 					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 558.8 295.91 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0eccb80e-10e6-4dbb-948d-7b1dd72eab4b")
+		(property "Reference" "#PWR04"
+			(at 565.15 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 562.61 295.9099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 558.8 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 558.8 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 558.8 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6174bc7b-fd0c-4795-8ce5-1772c5da43af")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -32200,6 +32822,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 543.56 295.91 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "27fb5e70-0be6-4714-bace-a1885935b2da")
+		(property "Reference" "R20"
+			(at 539.242 295.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10 kΩ"
+			(at 541.274 295.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 545.338 295.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 543.56 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 543.56 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5883f71b-52ad-41bd-8f3f-4b11a70b82ee")
+		)
+		(pin "1"
+			(uuid "bb98d6ea-c942-404c-a69d-1c461a256371")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 541.02 135.89 180)
 		(unit 1)
@@ -32275,6 +32976,106 @@
 			(project "RAM Cart"
 				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
 					(reference "C69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EP4CE6E22C8N:EPCS4SI8N")
+		(at 553.72 309.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "28ef8b85-6d96-4d0d-bcd9-cbbe38fdfa8f")
+		(property "Reference" "U8"
+			(at 562.61 308.6099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "EPCS4SI8N"
+			(at 562.61 311.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 553.72 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS6404L_3SQR_v2_3_PKG-1954826.pdf"
+			(at 553.72 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "64 Mbit / 8M x 8-bits serial pseudo SRAM MEMORY, up to 133MHz, 2.7-3.6V supply, SOIC-8 (SOP-8)"
+			(at 553.72 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "f023b912-660a-4cf1-a8ce-76e117ebabd6")
+		)
+		(pin "5"
+			(uuid "2c7051c3-57bf-4246-80a4-191548885d70")
+		)
+		(pin "7"
+			(uuid "62a87b98-93a0-4fbb-9cf1-ca0f70fb655e")
+		)
+		(pin "6"
+			(uuid "e33acd7d-6ff7-420c-a7ea-1062f75b33d2")
+		)
+		(pin "3"
+			(uuid "9faedc3f-39c2-4c5c-821c-7063558cef97")
+		)
+		(pin "1"
+			(uuid "8b74c778-66f3-4929-bf76-06d4595c55bc")
+		)
+		(pin "8"
+			(uuid "aa68b88d-4b8f-46dd-b93f-be75cab15563")
+		)
+		(pin "2"
+			(uuid "af944872-519e-4997-9b26-27a4e98e0d53")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -33762,6 +34563,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 91.44 387.35 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35e79cb6-53db-4499-ac89-7bf9e9b83551")
+		(property "Reference" "#PWR025"
+			(at 91.44 383.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 91.44 392.43 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 91.44 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "610f7dc3-658a-46ce-817b-91e37997fb66")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 318.77 157.48 270)
 		(unit 1)
@@ -33833,6 +34711,85 @@
 			(project "RAM Cart"
 				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
 					(reference "#PWR0144")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 91.44 383.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "375052ef-7ddb-4be7-baa5-1f04e8912274")
+		(property "Reference" "R19"
+			(at 95.758 383.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10 kΩ"
+			(at 93.726 383.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 89.662 383.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 383.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 91.44 383.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9215c8e5-260b-4ed5-b916-29b6e2f92da1")
+		)
+		(pin "1"
+			(uuid "e8d53e13-7924-4087-8055-5ca2c947faf8")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -36040,6 +36997,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 553.72 322.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4cabdac8-cc33-4a0f-b12e-f6965fd0eef8")
+		(property "Reference" "#PWR01"
+			(at 553.72 328.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 553.72 327.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 553.72 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 553.72 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 553.72 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "76f72ff1-251b-4819-b402-9204a8eb8d0e")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 265.43 397.51 0)
 		(unit 1)
 		(body_style 1)
@@ -36192,6 +37227,83 @@
 			(project "RAM Cart"
 				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
 					(reference "C50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 553.72 292.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4e9d9bed-816f-4157-8bf2-b31c4f130005")
+		(property "Reference" "#PWR029"
+			(at 553.72 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 553.72 287.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 553.72 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 553.72 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 553.72 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5452b82f-cbb6-4e62-98d3-0fe2419a1f99")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -40456,6 +41568,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 538.48 312.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "75b4ebb5-86e0-4532-9ba7-9496c95c1777")
+		(property "Reference" "#PWR030"
+			(at 542.29 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 533.4 312.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 538.48 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 538.48 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 538.48 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7d1520ad-d6f0-4331-9f55-46fafae15df4")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 251.46 298.45 270)
 		(unit 1)
@@ -41181,6 +42370,83 @@
 			(project "RAM Cart"
 				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
 					(reference "#PWR0160")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 543.56 292.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7c8231b3-f71b-4a26-9cdc-9e612b7c178b")
+		(property "Reference" "#PWR027"
+			(at 543.56 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 543.56 287.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 543.56 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 543.56 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 543.56 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0d19277-be62-4288-91c4-0496e1baa230")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -46203,7 +47469,7 @@
 		(dnp no)
 		(uuid "abab8491-0c3a-4a75-98c8-ee66be792a0a")
 		(property "Reference" "R12"
-			(at 322.58 107.442 90)
+			(at 322.58 115.824 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -46213,7 +47479,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 322.58 109.474 90)
+			(at 322.58 113.792 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -48664,6 +49930,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 556.26 295.91 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c2d31b30-9fd6-401c-8f78-0db94955399c")
+		(property "Reference" "C88"
+			(at 558.038 293.116 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 556.26 293.878 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 556.26 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 556.26 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 566.42 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3f81d33b-f2a1-4c56-a724-24e7be5abaf3")
+		)
+		(pin "1"
+			(uuid "1f334d90-6e25-4e1c-8905-1646ccf5d5b7")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "C88")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 374.65 227.33 90)
 		(unit 1)
@@ -49679,6 +51026,85 @@
 			(project "RAM Cart"
 				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
 					(reference "#PWR0130")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 36.83 364.49 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca8f92ac-83ad-4923-94f8-187021ea2d3c")
+		(property "Reference" "R17"
+			(at 32.766 364.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10 kΩ"
+			(at 34.544 364.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 38.608 364.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 36.83 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3466269c-a023-43ef-a01f-5bb04e6a559b")
+		)
+		(pin "1"
+			(uuid "f0ff8e3d-448a-4b64-8fce-890074a13adf")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -51023,6 +52449,83 @@
 			(project "RAM Cart"
 				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
 					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 538.48 314.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d8f5d126-57ae-4aa4-9186-9467cfe89f38")
+		(property "Reference" "#PWR032"
+			(at 542.29 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 533.4 314.96 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 538.48 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 538.48 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 538.48 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c82f8d22-e2f8-4e2a-bd7c-62b091c5700b")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -52915,6 +54418,83 @@
 			(project "RAM Cart"
 				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
 					(reference "C76")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 36.83 360.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ebfcced6-37a4-4e6d-89a0-009bdc69a159")
+		(property "Reference" "#PWR022"
+			(at 36.83 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 36.83 355.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 36.83 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 36.83 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58b71b06-6277-480e-ad5a-1b99642a624c")
+		)
+		(instances
+			(project "RAM Cart"
+				(path "/2479213f-20d7-4936-9c27-0aac394668c8"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
