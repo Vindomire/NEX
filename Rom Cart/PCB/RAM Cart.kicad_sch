@@ -11178,7 +11178,7 @@
 	(text_box "EP4CE6E22C8N FPGA (CHIP NOT DEV BOARD)"
 		(exclude_from_sim no)
 		(at 307.34 15.24 0)
-		(size 271.78 260.35)
+		(size 273.05 260.35)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -11546,6 +11546,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4c8b53b6-306a-4788-9e39-23659cfb2edb")
+	)
+	(junction
+		(at 552.45 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e77732c-ee72-459b-b89b-f5e7393166ae")
 	)
 	(junction
 		(at 54.61 40.64)
@@ -12437,10 +12443,6 @@
 		(at 168.91 124.46)
 		(uuid "f4568530-45ec-432c-b6df-51f56cb0b011")
 	)
-	(no_connect
-		(at 232.41 67.31)
-		(uuid "f5fdf87e-5182-41e4-8615-99b9b5ad7812")
-	)
 	(wire
 		(pts
 			(xy 254 78.74) (xy 264.16 78.74)
@@ -12909,7 +12911,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 203.2) (xy 344.17 203.2)
+			(xy 355.6 203.2) (xy 350.52 203.2)
 		)
 		(stroke
 			(width 0)
@@ -15590,6 +15592,16 @@
 			(type default)
 		)
 		(uuid "64d057b0-bdb6-4dd5-80ce-fd2ed2847d48")
+	)
+	(wire
+		(pts
+			(xy 552.45 127) (xy 565.15 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64d8f1fb-dd79-4d59-9121-18ca13b6d8ee")
 	)
 	(wire
 		(pts
@@ -18892,7 +18904,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 207.01) (xy 344.17 207.01)
+			(xy 355.6 207.01) (xy 350.52 207.01)
 		)
 		(stroke
 			(width 0)
@@ -19932,6 +19944,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 67.31) (xy 237.49 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e81f665b-7a7e-4ed0-ba09-81837d34d653")
+	)
+	(wire
+		(pts
 			(xy 273.05 144.78) (xy 289.56 144.78)
 		)
 		(stroke
@@ -20501,7 +20523,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 199.39) (xy 344.17 199.39)
+			(xy 355.6 199.39) (xy 350.52 199.39)
 		)
 		(stroke
 			(width 0)
@@ -21182,6 +21204,30 @@
 		(uuid "0c7742d5-aa18-420a-9c26-4dd4449ead23")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 224.0257 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MSEL1 MODE"
+		(shape input)
+		(at 565.15 127 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0c7879b7-1943-404e-9c88-3383db024207")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 579.9883 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22299,7 +22345,7 @@
 	)
 	(global_label "FPGA CIRAM_CE"
 		(shape input)
-		(at 344.17 199.39 180)
+		(at 350.52 199.39 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -22309,7 +22355,7 @@
 		)
 		(uuid "37589a2a-d8d2-45bc-b27b-10a08bae9e6d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 326.4286 199.39 0)
+			(at 332.7786 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22406,6 +22452,30 @@
 		(uuid "3acd642c-1415-473c-bc77-345f23c09da8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 378.2399 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MSEL1 MODE"
+		(shape input)
+		(at 237.49 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3bc05c99-aa11-45de-8ea5-7821ec98d5a0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 252.3283 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23427,7 +23497,7 @@
 	)
 	(global_label "FPGA ROMSEL"
 		(shape input)
-		(at 344.17 203.2 180)
+		(at 350.52 203.2 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -23437,7 +23507,7 @@
 		)
 		(uuid "5ab3ce37-5fac-436b-bb6a-ad2e242f13a9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 328.0615 203.2 0)
+			(at 334.4115 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27195,7 +27265,7 @@
 	)
 	(global_label "FPGA M2"
 		(shape input)
-		(at 344.17 207.01 180)
+		(at 350.52 207.01 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -27205,7 +27275,7 @@
 		)
 		(uuid "e54e2b83-1920-4b2d-8fca-ae9df2dd2a4e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 332.8391 207.01 0)
+			(at 339.1891 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
