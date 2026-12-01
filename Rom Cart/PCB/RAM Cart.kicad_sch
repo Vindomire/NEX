@@ -12660,16 +12660,16 @@
 		(uuid "7fcaeaa8-3536-4d72-aaea-1a81f2ecefc8")
 	)
 	(no_connect
+		(at 355.6 207.01)
+		(uuid "8ce81581-54e1-4d65-8686-8c06c3fb34dd")
+	)
+	(no_connect
 		(at 203.2 55.88)
 		(uuid "91e75722-84ee-4442-b1b6-b36e97f1a473")
 	)
 	(no_connect
 		(at 306.07 139.7)
 		(uuid "9cd6d0da-c0bc-4dea-961a-9685e80a8771")
-	)
-	(no_connect
-		(at 355.6 168.91)
-		(uuid "a60d54f0-f014-464d-af28-c5fd5638387a")
 	)
 	(no_connect
 		(at 529.59 153.67)
@@ -16765,6 +16765,16 @@
 	)
 	(wire
 		(pts
+			(xy 355.6 168.91) (xy 350.52 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81f99d77-e455-4a6a-917c-56e5464c3590")
+	)
+	(wire
+		(pts
 			(xy 461.01 38.1) (xy 459.74 38.1)
 		)
 		(stroke
@@ -19212,16 +19222,6 @@
 			(type default)
 		)
 		(uuid "c7812c83-50b0-4a4f-bb56-e62bb3f9a6a2")
-	)
-	(wire
-		(pts
-			(xy 355.6 207.01) (xy 350.52 207.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c84205b8-16d4-4f20-beed-808fb414a17b")
 	)
 	(wire
 		(pts
@@ -25520,6 +25520,30 @@
 			)
 		)
 	)
+	(global_label "FPGA M2"
+		(shape input)
+		(at 350.52 168.91 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "94c7360c-ad07-4794-ac02-c70a4f8aca2e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 339.1891 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "Cart_5V"
 		(shape input)
 		(at 24.13 327.66 270)
@@ -27693,30 +27717,6 @@
 		(uuid "e4cc3011-bc05-4290-8990-119552a185af")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 234.9887 361.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "FPGA M2"
-		(shape input)
-		(at 350.52 207.01 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e54e2b83-1920-4b2d-8fca-ae9df2dd2a4e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 339.1891 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
