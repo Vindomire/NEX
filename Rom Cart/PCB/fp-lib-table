@@ -2,6 +2,6 @@
 	(version 7)
 	(lib (name "NES") (type "KiCad") (uri "${KIPRJMOD}/Libraries/NES.pretty") (options "") (descr ""))
 	(lib (name "IND_BOURNS_SRN3015") (type "KiCad") (uri "${KIPRJMOD}/Libraries/footprints.pretty") (options "") (descr ""))
-	(lib (name "Libraries") (type "KiCad") (uri "${KIPRJMOD}/Libraries.pretty") (options "") (descr ""))
-	(lib (name "Libraries") (type "KiCad") (uri "${KIPRJMOD}/Libraries.pretty") (options "") (descr ""))
+	(lib (name "Libraries") (type "KiCad") (uri "${KIPRJMOD}/Libraries/NES.pretty") (options "") (descr ""))
+	(lib (name "GCT_MEM2090") (type "KiCad") (uri "${KIPRJMOD}/Libraries/GCT_MEM2090.pretty") (options "") (descr ""))
 )
