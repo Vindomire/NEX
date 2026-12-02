@@ -685,7 +685,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "./",
+      "plot": "PDF/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""

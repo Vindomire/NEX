@@ -1,1 +1,109 @@
-Rom Cart/PCB/.history/
+# ============================================================
+# Operating system / editor clutter
+# ============================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+# ============================================================
+# KiCad
+# ============================================================
+
+# Local project preferences
+*.kicad_prl
+
+# Lock files
+*.lck
+
+# Footprint cache
+fp-info-cache
+
+# Local history (if not intentionally versioned)
+**/.history/
+
+# Generated manufacturing output
+Gerber/
+gerber/
+Drill/
+drill/
+Manufacturing/
+manufacturing/
+
+# ============================================================
+# Quartus
+# ============================================================
+
+# Compilation databases and intermediate files
+db/
+incremental_db/
+greybox_tmp/
+simulation/
+
+# Quartus workspace
+*.qws
+
+# Generated programming files
+*.sof
+*.pof
+*.jic
+*.rbf
+*.rpd
+
+# Generated reports and intermediate output
+*.rpt
+*.summary
+*.smsg
+*.done
+*.pin
+*.fit.summary
+*.map.summary
+*.sta.summary
+*.flow.rpt
+
+# ============================================================
+# Python / CircuitPython development
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.venv/
+venv/
+env/
+
+build/
+dist/
+*.egg-info/
+
+# ============================================================
+# Microcontroller build artifacts
+# ============================================================
+
+*.uf2
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.a
+
+# ============================================================
+# Temporary exports / generated documentation
+# ============================================================
+
+PDF/
+pdf/
+exports/
+temp/
+tmp/
